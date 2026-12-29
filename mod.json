@@ -1,0 +1,15 @@
+{
+  "geode": "6.2.0",
+  "gd": { "android": "2.2091" },
+  "id": "decoia.auto-deco",
+  "name": "Deco IA",
+  "version": "v1.1.0",
+  "developer": "DecoIA",
+  "description": "Decora tu nivel automaticamente segun el estilo que escribas.",
+  "dependencies": { "geode.node-ids": ">=v1.23.3" },
+  "settings": {
+    "api-key": { "type": "string", "name": "API key de Gemini", "default": "" },
+    "modelo": { "type": "string", "name": "Modelo de IA", "default": "gemini-3.5-flash-lite" },
+    "objeto": { "type": "int", "name": "ID del cuadrado de color", "default": 211, "min": 1, "max": 5000 }
+  }
+}
